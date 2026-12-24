@@ -1,0 +1,15 @@
+node_modules/
+test-results/
+playwright-report/
+.DS_Store
+Thumbs.db
+*.zip
+*.exe
+*.html
+!index.html
+*.png
+*.jpg
+*.jpeg
+*.heic
+*.webp
+!docs/preview.jpg

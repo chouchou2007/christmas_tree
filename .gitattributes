@@ -1,0 +1,3 @@
+* text=auto eol=lf
+assets/*.js -diff linguist-vendored
+*.jpg binary
