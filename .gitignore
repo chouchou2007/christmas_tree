@@ -1,15 +1,34 @@
+# Personal exports and archives
+*.html
+!/index.html
+*.htm
+*.zip
+*.7z
+*.rar
+*.exe
+
+# Photos, screenshots and videos
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.heic
+*.heif
+*.avif
+*.gif
+*.bmp
+*.tif
+*.tiff
+*.mp4
+*.mov
+*.m4v
+*.webm
+*.avi
+*.mkv
+
+# Local tools
 node_modules/
 test-results/
 playwright-report/
 .DS_Store
 Thumbs.db
-*.zip
-*.exe
-*.html
-!index.html
-*.png
-*.jpg
-*.jpeg
-*.heic
-*.webp
-!docs/preview.jpg
