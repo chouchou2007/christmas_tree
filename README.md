@@ -2,7 +2,11 @@
 
 一个送给 crush 的小把戏。把你们的照片挂在树上，张开手，让它们和星光一起散开。
 
-**[下载圣诞树](https://github.com/chouchou2007/christmas_tree/archive/refs/heads/main.zip)** · 解压后用 Chrome 或 Edge 打开 `index.html`。这一个文件就能离线运行，无需安装。
+**[直接打开圣诞树](https://chouchou2007.github.io/christmas_tree/)** · **[下载离线版](https://github.com/chouchou2007/christmas_tree/archive/refs/heads/main.zip)**
+
+手机浏览器可以直接打开上面的网址。左右滑动旋转，点下方的箭头按钮散开或聚拢。点照片放大，左右滑动翻页，点空白处返回。手势模型在后台加载，不影响触屏操作。
+
+公开网址只展示节日示例。导入照片和写信都在本机完成，分享网址不会带上你添加的内容。要离线使用，解压后用 Chrome 或 Edge 打开 `index.html`。
 
 ![星光圣诞树和 12 张冬日示例图](https://raw.githubusercontent.com/chouchou2007/christmas_tree/56e524e3b2bc6c9163839cd5c14a240a3a476b52/docs/preview.jpg)
 
